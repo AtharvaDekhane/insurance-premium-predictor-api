@@ -16,7 +16,7 @@ You must generate it by running the Jupyter Notebook.
 
 Navigate to:
 
-app/models/content/fastapi-ml-model.ipynb
+app/models/fastapi-ml-model.ipynb
 
 
 ### Run the notebook:
